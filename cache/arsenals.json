@@ -1,1 +1,471 @@
-{}
+{
+ "sale": {
+  "name": "Chris Sale",
+  "hand": "LHP",
+  "role": "Low-slot lefty — east-west fastball/slider picture.",
+  "pitches": [
+   [
+    "4-Seam",
+    41,
+    96,
+    "+10″",
+    "15″",
+    2351
+   ],
+   [
+    "Slider",
+    40,
+    80,
+    "-4″",
+    "12″",
+    2529
+   ],
+   [
+    "Changeup",
+    10,
+    88,
+    "0″",
+    "16″",
+    1859
+   ],
+   [
+    "Sinker",
+    8,
+    96,
+    "+2″",
+    "18″",
+    2211
+   ]
+  ]
+ },
+ "skubal": {
+  "name": "Tarik Skubal",
+  "hand": "LHP",
+  "role": "Power lefty — elite fastball/changeup combo.",
+  "pitches": [
+   [
+    "4-Seam",
+    38,
+    97,
+    "+17″",
+    "3″",
+    2332
+   ],
+   [
+    "Changeup",
+    26,
+    88,
+    "+5″",
+    "14″",
+    1847
+   ],
+   [
+    "Sinker",
+    18,
+    97,
+    "+12″",
+    "13″",
+    2193
+   ],
+   [
+    "Slider",
+    14,
+    90,
+    "+4″",
+    "3″",
+    2203
+   ],
+   [
+    "Curveball",
+    5,
+    80,
+    "-5″",
+    "9″",
+    2547
+   ]
+  ]
+ },
+ "snell": {
+  "name": "Blake Snell",
+  "hand": "LHP",
+  "role": "High-ride heater up, big breaking balls down.",
+  "pitches": [
+   [
+    "4-Seam",
+    50,
+    96,
+    "+19″",
+    "6″",
+    2490
+   ],
+   [
+    "Curveball",
+    22,
+    80,
+    "-9″",
+    "14″",
+    2453
+   ],
+   [
+    "Changeup",
+    18,
+    85,
+    "+8″",
+    "13″",
+    1820
+   ],
+   [
+    "Slider",
+    11,
+    89,
+    "+7″",
+    "4″",
+    2368
+   ]
+  ]
+ },
+ "valdez": {
+  "name": "Framber Valdez",
+  "hand": "LHP",
+  "role": "Ground-ball model — heavy sinker, big curve. A great template for your arsenal.",
+  "pitches": [
+   [
+    "Sinker",
+    44,
+    94,
+    "+6″",
+    "15″",
+    2170
+   ],
+   [
+    "Curveball",
+    30,
+    78,
+    "-14″",
+    "13″",
+    2847
+   ],
+   [
+    "Changeup",
+    18,
+    89,
+    "+3″",
+    "14″",
+    1645
+   ],
+   [
+    "Slider",
+    5,
+    86,
+    "+0″",
+    "3″",
+    2423
+   ],
+   [
+    "4-Seam",
+    4,
+    95,
+    "+13″",
+    "6″",
+    2195
+   ]
+  ]
+ },
+ "cole": {
+  "name": "Gerrit Cole",
+  "hand": "RHP",
+  "role": "Prototype power righty — ride up, breaking down.",
+  "pitches": [
+   [
+    "4-Seam",
+    49,
+    97,
+    "+17″",
+    "10″",
+    2322
+   ],
+   [
+    "Slider",
+    20,
+    90,
+    "+2″",
+    "4″",
+    2498
+   ],
+   [
+    "Curveball",
+    14,
+    83,
+    "-14″",
+    "12″",
+    2816
+   ],
+   [
+    "Changeup",
+    13,
+    86,
+    "+8″",
+    "15″",
+    1929
+   ],
+   [
+    "Sinker",
+    4,
+    96,
+    "+12″",
+    "16″",
+    2315
+   ]
+  ]
+ },
+ "burnes": {
+  "name": "Corbin Burnes",
+  "hand": "RHP",
+  "role": "Cutter-led — builds everything off a plus cutter.",
+  "pitches": [
+   [
+    "Cutter",
+    54,
+    92,
+    "+13″",
+    "0″",
+    2509
+   ],
+   [
+    "Curveball",
+    24,
+    78,
+    "-9″",
+    "10″",
+    2669
+   ],
+   [
+    "Changeup",
+    11,
+    86,
+    "+6″",
+    "15″",
+    1992
+   ],
+   [
+    "Sinker",
+    8,
+    93,
+    "+10″",
+    "13″",
+    2357
+   ]
+  ]
+ },
+ "strider": {
+  "name": "Spencer Strider",
+  "hand": "RHP",
+  "role": "Two-pitch power — huge ride plus a wipeout slider.",
+  "pitches": [
+   [
+    "4-Seam",
+    48,
+    95,
+    "+17″",
+    "9″",
+    2338
+   ],
+   [
+    "Slider",
+    28,
+    84,
+    "+5″",
+    "4″",
+    2188
+   ],
+   [
+    "Curveball",
+    14,
+    78,
+    "-7″",
+    "6″",
+    2645
+   ],
+   [
+    "Changeup",
+    10,
+    86,
+    "+8″",
+    "16″",
+    2096
+   ]
+  ]
+ },
+ "webb": {
+  "name": "Logan Webb",
+  "hand": "RHP",
+  "role": "Sinker / sweeper ground-ball machine.",
+  "pitches": [
+   [
+    "Sinker",
+    29,
+    92,
+    "+0″",
+    "16″",
+    1949
+   ],
+   [
+    "Changeup",
+    24,
+    86,
+    "-5″",
+    "10″",
+    1474
+   ],
+   [
+    "Sweeper",
+    20,
+    84,
+    "+1″",
+    "14″",
+    2602
+   ],
+   [
+    "4-Seam",
+    14,
+    92,
+    "+10″",
+    "8″",
+    2081
+   ],
+   [
+    "Cutter",
+    13,
+    90,
+    "+7″",
+    "1″",
+    2311
+   ]
+  ]
+ },
+ "verlander": {
+  "name": "Justin Verlander",
+  "hand": "RHP",
+  "role": "High-IVB ride leader — the prototype rising four-seam.",
+  "pitches": [
+   [
+    "4-Seam",
+    42,
+    93,
+    "+18″",
+    "10″",
+    2382
+   ],
+   [
+    "Slider",
+    25,
+    87,
+    "+6″",
+    "2″",
+    2444
+   ],
+   [
+    "Curveball",
+    18,
+    79,
+    "-10″",
+    "7″",
+    2788
+   ],
+   [
+    "Changeup",
+    15,
+    83,
+    "+8″",
+    "13″",
+    1762
+   ]
+  ]
+ },
+ "gausman": {
+  "name": "Kevin Gausman",
+  "hand": "RHP",
+  "role": "Fastball / splitter — the model modern splitter.",
+  "pitches": [
+   [
+    "4-Seam",
+    51,
+    94,
+    "+17″",
+    "10″",
+    2293
+   ],
+   [
+    "Splitter",
+    39,
+    84,
+    "+4″",
+    "14″",
+    1566
+   ],
+   [
+    "Slider",
+    8,
+    84,
+    "+3″",
+    "1″",
+    2266
+   ]
+  ]
+ },
+ "holmes": {
+  "name": "Clay Holmes",
+  "hand": "RHP",
+  "role": "Sinker / sweeper — huge sweep off heavy sink.",
+  "pitches": [
+   [
+    "Sinker",
+    49,
+    93,
+    "+2″",
+    "16″",
+    2120
+   ],
+   [
+    "Sweeper",
+    18,
+    81,
+    "-4″",
+    "17″",
+    2816
+   ],
+   [
+    "Changeup",
+    14,
+    88,
+    "-1″",
+    "9″",
+    843
+   ],
+   [
+    "Slider",
+    7,
+    85,
+    "-3″",
+    "2″",
+    2635
+   ],
+   [
+    "Curveball",
+    7,
+    81,
+    "-14″",
+    "10″",
+    2952
+   ],
+   [
+    "Cutter",
+    4,
+    89,
+    "+3″",
+    "2″",
+    2579
+   ]
+  ]
+ }
+}
